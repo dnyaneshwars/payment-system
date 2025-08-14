@@ -1,0 +1,12 @@
+{
+  "largeAmountThreshold": 500,
+  "weights": {
+    "largeAmount": 0.35,
+    "suspiciousDomain": 0.4
+  },
+  "suspiciousDomains": [".ru", "test.com", ".xyz"]
+}
+
+
+
+
